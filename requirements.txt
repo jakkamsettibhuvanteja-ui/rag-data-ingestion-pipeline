@@ -1,0 +1,9 @@
+langchain-core>=0.3.0
+langchain-google-genai>=2.1.0
+python-dotenv>=1.0.0
+pypdf
+python-docx
+langchain-text-splitters
+faiss-cpu
+rank-bm25
+numpy

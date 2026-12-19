@@ -1,0 +1,16 @@
+Python is a high-level, general-purpose programming language.
+It is popular because of its readable syntax and large ecosystem.
+
+Python supports object-oriented programming.
+Classes define the structure of objects.
+Objects contain data and methods that operate on that data.
+
+Python provides built-in data structures such as lists,
+tuples, dictionaries, and sets.
+Lists are ordered and mutable.
+Tuples are ordered and immutable.
+Dictionaries store data as key-value pairs.
+Sets store unique elements.
+
+Python is widely used in artificial intelligence,
+machine learning, web development, automation, and data analysis.

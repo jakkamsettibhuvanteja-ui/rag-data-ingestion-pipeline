@@ -1,0 +1,32 @@
+[
+    {
+        "query": "How do computers learn from data?",
+        "relevant_sources": [
+            "machine_learning.txt"
+        ]
+    },
+    {
+        "query": "What is supervised learning?",
+        "relevant_sources": [
+            "machine_learning.txt"
+        ]
+    },
+    {
+        "query": "What are the differences between lists and tuples in Python?",
+        "relevant_sources": [
+            "python_programming.txt"
+        ]
+    },
+    {
+        "query": "What is deep learning used for?",
+        "relevant_sources": [
+            "machine_learning.txt"
+        ]
+    },
+    {
+        "query": "What are Python dictionaries?",
+        "relevant_sources": [
+            "python_programming.txt"
+        ]
+    }
+]

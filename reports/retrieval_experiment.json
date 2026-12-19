@@ -1,0 +1,38 @@
+[
+    {
+        "retriever": "FAISS",
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "k": 3,
+        "number_of_queries": 5,
+        "evaluation_time_seconds": 6.9906
+    },
+    {
+        "retriever": "BM25",
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 0.9,
+        "k": 3,
+        "number_of_queries": 5,
+        "evaluation_time_seconds": 0.0018
+    },
+    {
+        "retriever": "Hybrid",
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "k": 3,
+        "number_of_queries": 5,
+        "evaluation_time_seconds": 5.4067
+    },
+    {
+        "retriever": "Parent-Child",
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "k": 3,
+        "number_of_queries": 5,
+        "evaluation_time_seconds": 5.4345
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "strategy": "fixed",
+        "number_of_chunks": 23,
+        "average_chunk_length": 450.39130434782606,
+        "indexing_time_seconds": 2.6001,
+        "evaluation_time_seconds": 7.1542,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "k": 3,
+        "number_of_queries": 5
+    },
+    {
+        "strategy": "sentence",
+        "number_of_chunks": 26,
+        "average_chunk_length": 364.6923076923077,
+        "indexing_time_seconds": 2.5568,
+        "evaluation_time_seconds": 5.7305,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "k": 3,
+        "number_of_queries": 5
+    },
+    {
+        "strategy": "paragraph",
+        "number_of_chunks": 22,
+        "average_chunk_length": 432.04545454545456,
+        "indexing_time_seconds": 2.2848,
+        "evaluation_time_seconds": 6.1137,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "k": 3,
+        "number_of_queries": 5
+    },
+    {
+        "strategy": "recursive",
+        "number_of_chunks": 23,
+        "average_chunk_length": 417.5652173913044,
+        "indexing_time_seconds": 2.2458,
+        "evaluation_time_seconds": 5.5394,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "k": 3,
+        "number_of_queries": 5
+    }
+]

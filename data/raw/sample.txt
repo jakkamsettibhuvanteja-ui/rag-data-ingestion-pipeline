@@ -1,0 +1,14 @@
+ARTIFICIAL INTELLIGENCE
+
+Artificial Intelligence is a branch of computer science
+that focuses on creating intelligent machines.
+
+MACHINE LEARNING
+
+Machine Learning is a subset of Artificial Intelligence.
+It allows computers to learn patterns from data.
+
+DEEP LEARNING
+
+Deep Learning is a subset of Machine Learning.
+It uses neural networks with multiple layers.

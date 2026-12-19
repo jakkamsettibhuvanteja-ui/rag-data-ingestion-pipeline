@@ -1,0 +1,17 @@
+Machine learning is a branch of artificial intelligence.
+It allows computers to learn patterns from data and make predictions.
+Machine learning algorithms can be divided into supervised learning,
+unsupervised learning, and reinforcement learning.
+
+Supervised learning uses labelled training data.
+Classification and regression are common supervised learning tasks.
+Classification predicts categories, while regression predicts numerical values.
+
+Unsupervised learning works with unlabelled data.
+Clustering is a common unsupervised learning technique.
+It groups similar data points together.
+
+Deep learning is a subfield of machine learning.
+It uses artificial neural networks with multiple layers.
+Deep learning is commonly applied in computer vision,
+natural language processing, and speech recognition.
